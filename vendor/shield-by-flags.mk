@@ -28,6 +28,8 @@ endif
 
 ifeq ($(TARGET_TEGRA_VARIANT),shield)
 ifeq ($(NV_ANDROID_FRAMEWORK_ENHANCEMENTS),true)
+ifneq ($(TARGET_TEGRA_TEGRAZONE_APP),false)
 $(call inherit-product, $(LOCAL_PATH)/TegraZone/tegrazone.mk)
+endif
 endif
 endif
